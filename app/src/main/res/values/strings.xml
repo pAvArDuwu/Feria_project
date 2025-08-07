@@ -14,4 +14,5 @@
     <string name="transporteyaa">TransporteYA</string>
     <string name="hola_usuario">¡Hola, Usuario!</string>
     <string name="santa_cruz_bolivia">Santa Cruz, Bolivia</string>
+    <string name="selecciona_linea">Seleccione la linea a la que pertenece</string>
 </resources>
